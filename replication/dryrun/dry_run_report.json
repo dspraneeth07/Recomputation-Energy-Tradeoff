@@ -1,0 +1,907 @@
+{
+ "study": "E2AGI GAI-003 ReverseCross replication",
+ "date": "2026-12-12",
+ "data": "SIMULATED, no measurement",
+ "seed": 20261212,
+ "config": "config.yaml (unchanged) + replication/config.replication.yaml",
+ "scenarios": [
+  {
+   "scenario": "S01_original_pattern",
+   "purpose": "18 of 19 decisive agree, one sign only; shape effect; cache model worse",
+   "result": "PASS",
+   "labels": {
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "REFUTED",
+    "H6": "SUPPORTED",
+    "H7": "SUPPORTED"
+   },
+   "h3_detail": {
+    "decisive": 19,
+    "agreement": 0.9473684210526315,
+    "wilson95": [
+     0.7536126862526763,
+     0.9906480060413981
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     -0.687004166666667,
+     -0.12174791666666672
+    ],
+    "bound_j": 0.012583333333333335
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "VALID",
+     "obtained": "VALID",
+     "result": "PASS"
+    },
+    {
+     "check": "H3",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "H4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "H5",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "check": "H6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "H7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "both_measured_signs_present",
+     "expected": false,
+     "obtained": false,
+     "result": "PASS"
+    },
+    {
+     "check": "R1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "R2",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "R3 (all eight)",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "R5 overlaps",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    },
+    {
+     "check": "X3 equivalent count",
+     "expected": 5,
+     "obtained": 5,
+     "result": "PASS"
+    },
+    {
+     "check": "multiplicity H4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "multiplicity H5",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "check": "multiplicity H7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "H5 bootstrap replay equals analyze",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    },
+    {
+     "check": "labels consistent with package decisions",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S02_h3_refuted",
+   "purpose": "12 of 19 decisive disagree (Wilson upper bound below 0.8)",
+   "result": "PASS",
+   "labels": {
+    "H3": "REFUTED",
+    "H4": "SUPPORTED",
+    "H5": "REFUTED",
+    "H6": "SUPPORTED",
+    "H7": "SUPPORTED"
+   },
+   "h3_detail": {
+    "decisive": 19,
+    "agreement": 0.3684210526315789,
+    "wilson95": [
+     0.19149512641954003,
+     0.5896046699645555
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     -0.8078354166666667,
+     -0.2219104166666668
+    ],
+    "bound_j": 0.012583333333333335
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "VALID",
+     "obtained": "VALID",
+     "result": "PASS"
+    },
+    {
+     "check": "H3",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "check": "labels consistent with package decisions",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S03_h3_inconclusive",
+   "purpose": "14 of 19 agree (A below 0.8, Wilson upper bound above 0.8)",
+   "result": "PASS",
+   "labels": {
+    "H3": "INCONCLUSIVE",
+    "H4": "SUPPORTED",
+    "H5": "REFUTED",
+    "H6": "SUPPORTED",
+    "H7": "SUPPORTED"
+   },
+   "h3_detail": {
+    "decisive": 19,
+    "agreement": 0.7368421052631579,
+    "wilson95": [
+     0.5120844892295056,
+     0.8819358772791221
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     -0.7108395833333332,
+     -0.15033125000000008
+    ],
+    "bound_j": 0.012583333333333335
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "VALID",
+     "obtained": "VALID",
+     "result": "PASS"
+    },
+    {
+     "check": "H3",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "check": "labels consistent with package decisions",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S04_h3_not_identifiable",
+   "purpose": "14 of 24 decisive (below 60%)",
+   "result": "PASS",
+   "labels": {
+    "H3": "NOT IDENTIFIABLE",
+    "H4": "SUPPORTED",
+    "H5": "REFUTED",
+    "H6": "SUPPORTED",
+    "H7": "SUPPORTED"
+   },
+   "h3_detail": {
+    "decisive": 14,
+    "agreement": 1.0,
+    "wilson95": [
+     0.7846891945970195,
+     0.9999999999999999
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     -0.6841729166666668,
+     -0.11816250000000003
+    ],
+    "bound_j": 0.0118125
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "VALID",
+     "obtained": "VALID",
+     "result": "PASS"
+    },
+    {
+     "check": "H3",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "check": "labels consistent with package decisions",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S05_h3_both_signs",
+   "purpose": "24 decisive, both measured signs, all agree",
+   "result": "PASS",
+   "labels": {
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "REFUTED",
+    "H6": "SUPPORTED",
+    "H7": "SUPPORTED"
+   },
+   "h3_detail": {
+    "decisive": 24,
+    "agreement": 1.0,
+    "wilson95": [
+     0.862023793448672,
+     0.9999999999999999
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     -0.6808479166666668,
+     -0.11383333333333337
+    ],
+    "bound_j": 0.013000000000000001
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "VALID",
+     "obtained": "VALID",
+     "result": "PASS"
+    },
+    {
+     "check": "H3",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "both_measured_signs_present",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    },
+    {
+     "check": "labels consistent with package decisions",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S06_h4_refuted",
+   "purpose": "no shape effect for any policy (equal shape means in every block)",
+   "result": "PASS",
+   "labels": {
+    "H3": "SUPPORTED",
+    "H4": "REFUTED",
+    "H5": "REFUTED",
+    "H6": "SUPPORTED",
+    "H7": "SUPPORTED"
+   },
+   "h3_detail": {
+    "decisive": 18,
+    "agreement": 1.0,
+    "wilson95": [
+     0.8241207740667156,
+     1.0
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     -0.3430937500000001,
+     -0.11258125000000001
+    ],
+    "bound_j": 0.009041666666666667
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "VALID",
+     "obtained": "VALID",
+     "result": "PASS"
+    },
+    {
+     "check": "H3",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "H4",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "check": "labels consistent with package decisions",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S07_h5_supported",
+   "purpose": "cache-aware errors one third of nominal errors",
+   "result": "PASS",
+   "labels": {
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "SUPPORTED",
+    "H6": "SUPPORTED",
+    "H7": "SUPPORTED"
+   },
+   "h3_detail": {
+    "decisive": 19,
+    "agreement": 0.9473684210526315,
+    "wilson95": [
+     0.7536126862526763,
+     0.9906480060413981
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     0.04058263888888888,
+     0.22900138888888885
+    ],
+    "bound_j": 0.012583333333333335
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "VALID",
+     "obtained": "VALID",
+     "result": "PASS"
+    },
+    {
+     "check": "H5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "labels consistent with package decisions",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S08_h5_equivalent",
+   "purpose": "MAE difference within +-0.05 mean |dE|",
+   "result": "PASS",
+   "labels": {
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "EQUIVALENT WITHIN BOUNDS",
+    "H6": "SUPPORTED",
+    "H7": "SUPPORTED"
+   },
+   "h3_detail": {
+    "decisive": 19,
+    "agreement": 0.9473684210526315,
+    "wilson95": [
+     0.7536126862526763,
+     0.9906480060413981
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     -0.00017692395833330404,
+     0.0001432125000000332
+    ],
+    "bound_j": 0.012583333333333335
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "VALID",
+     "obtained": "VALID",
+     "result": "PASS"
+    },
+    {
+     "check": "H5",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "check": "labels consistent with package decisions",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S09_h5_inconclusive",
+   "purpose": "MAE difference interval contains zero, wider than the bounds",
+   "result": "PASS",
+   "labels": {
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "INCONCLUSIVE",
+    "H6": "SUPPORTED",
+    "H7": "SUPPORTED"
+   },
+   "h3_detail": {
+    "decisive": 19,
+    "agreement": 0.9473684210526315,
+    "wilson95": [
+     0.7536126862526763,
+     0.9906480060413981
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     -0.1592315625,
+     0.12889124999999993
+    ],
+    "bound_j": 0.012583333333333335
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "VALID",
+     "obtained": "VALID",
+     "result": "PASS"
+    },
+    {
+     "check": "H5",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "check": "labels consistent with package decisions",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S10_h6_refuted",
+   "purpose": "reconstruction cheaper than store on every reversible shape",
+   "result": "PASS",
+   "labels": {
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "REFUTED",
+    "H6": "REFUTED",
+    "H7": "SUPPORTED"
+   },
+   "h3_detail": {
+    "decisive": 19,
+    "agreement": 0.9473684210526315,
+    "wilson95": [
+     0.7536126862526763,
+     0.9906480060413981
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     -0.687004166666667,
+     -0.12174791666666672
+    ],
+    "bound_j": 0.012583333333333335
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "VALID",
+     "obtained": "VALID",
+     "result": "PASS"
+    },
+    {
+     "check": "H6",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "check": "labels consistent with package decisions",
+     "expected": true,
+     "obtained": true,
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S11_reference_cv_invalid",
+   "purpose": "confirmatory reference CV 0.15 (gate G4)",
+   "result": "PASS",
+   "labels": {
+    "H3": "INVALID EXPERIMENT",
+    "H4": "INVALID EXPERIMENT",
+    "H5": "INVALID EXPERIMENT",
+    "H6": "INVALID EXPERIMENT",
+    "H7": "INVALID EXPERIMENT"
+   },
+   "h3_detail": {
+    "decisive": 19,
+    "agreement": 0.9473684210526315,
+    "wilson95": [
+     0.7536126862526763,
+     0.9906480060413981
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     -0.687004166666667,
+     -0.12174791666666672
+    ],
+    "bound_j": 0.012583333333333335
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "G4",
+     "obtained": "G4",
+     "result": "PASS"
+    },
+    {
+     "check": "H3",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "check": "H4",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "check": "H5",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "check": "H6",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "check": "H7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S12_foreign_load_invalid",
+   "purpose": "median foreign load 12 cores (gate G5)",
+   "result": "PASS",
+   "labels": {
+    "H3": "INVALID EXPERIMENT",
+    "H4": "INVALID EXPERIMENT",
+    "H5": "INVALID EXPERIMENT",
+    "H6": "INVALID EXPERIMENT",
+    "H7": "INVALID EXPERIMENT"
+   },
+   "h3_detail": {
+    "decisive": 19,
+    "agreement": 0.9473684210526315,
+    "wilson95": [
+     0.7536126862526763,
+     0.9906480060413981
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     -0.687004166666667,
+     -0.12174791666666672
+    ],
+    "bound_j": 0.012583333333333335
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "G5",
+     "obtained": "G5",
+     "result": "PASS"
+    },
+    {
+     "check": "H3",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "check": "H4",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "check": "H5",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "check": "H6",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "check": "H7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S13_prediction_leakage",
+   "purpose": "predictions frozen after the first confirmatory window",
+   "result": "PASS",
+   "labels": {
+    "H3": "NOT IDENTIFIABLE",
+    "H4": "SUPPORTED",
+    "H5": "NOT IDENTIFIABLE",
+    "H6": "SUPPORTED",
+    "H7": "NOT IDENTIFIABLE"
+   },
+   "h3_detail": {
+    "decisive": 19,
+    "agreement": 0.9473684210526315,
+    "wilson95": [
+     0.7536126862526763,
+     0.9906480060413981
+    ]
+   },
+   "h5_equivalence": {
+    "ci_j": [
+     -0.687004166666667,
+     -0.12174791666666672
+    ],
+    "bound_j": 0.012583333333333335
+   },
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "VALID",
+     "obtained": "VALID",
+     "result": "PASS"
+    },
+    {
+     "check": "H3",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "check": "H4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "H5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "check": "H6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "check": "H7",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S14_incomplete",
+   "purpose": "two confirmatory blocks missing after a crash (gate G6)",
+   "result": "PASS",
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "G6",
+     "obtained": "G6",
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S15_config_diff",
+   "purpose": "session ran with 7 blocks instead of the frozen 8 (config-diff guard)",
+   "result": "PASS",
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "VALID",
+     "obtained": "VALID",
+     "result": "PASS"
+    },
+    {
+     "check": "status",
+     "expected": "REFUSED_CONFIG_DIFF",
+     "obtained": "REFUSED_CONFIG_DIFF",
+     "result": "PASS"
+    }
+   ]
+  },
+  {
+   "scenario": "S16_sensor_refused",
+   "purpose": "sensor validation refused before any window (gate G3)",
+   "result": "PASS",
+   "checks": [
+    {
+     "check": "gate",
+     "expected": "G3",
+     "obtained": "G3",
+     "result": "PASS"
+    }
+   ]
+  }
+ ],
+ "attempt_rule": {
+  "result": "PASS",
+  "checks": [
+   {
+    "check": "A1 no attempt yet -> attempt 1",
+    "expected": 1,
+    "obtained": 1,
+    "result": "PASS"
+   },
+   {
+    "check": "A2 refused by G4 -> attempt 2",
+    "expected": 2,
+    "obtained": 2,
+    "result": "PASS"
+   },
+   {
+    "check": "A3 refused then valid -> none; attempt 2 confirmatory",
+    "expected": [
+     null,
+     2
+    ],
+    "obtained": [
+     null,
+     2
+    ],
+    "result": "PASS"
+   },
+   {
+    "check": "A4 three refusals -> none; INVALID EXPERIMENT",
+    "expected": [
+     null,
+     "INVALID_EXPERIMENT",
+     "INVALID EXPERIMENT"
+    ],
+    "obtained": [
+     null,
+     "INVALID_EXPERIMENT",
+     "INVALID EXPERIMENT"
+    ],
+    "result": "PASS"
+   },
+   {
+    "check": "A5 first attempt valid -> none",
+    "expected": null,
+    "obtained": null,
+    "result": "PASS"
+   },
+   {
+    "check": "A6 code gate: frozen digests match",
+    "expected": [],
+    "obtained": [],
+    "result": "PASS"
+   },
+   {
+    "check": "A7 code gate: a changed digest blocks the launch",
+    "expected": 1,
+    "obtained": 1,
+    "result": "PASS"
+   },
+   {
+    "check": "A8 torch build check on this machine",
+    "expected": true,
+    "obtained": true,
+    "result": "PASS"
+   },
+   {
+    "check": "A9 study label from the first valid attempt",
+    "expected": "SUPPORTED",
+    "obtained": "SUPPORTED",
+    "result": "PASS"
+   },
+   {
+    "check": "A10 code gate refuses a launch outside the public repository",
+    "expected": [
+     false,
+     true
+    ],
+    "obtained": [
+     false,
+     true
+    ],
+    "result": "PASS"
+   }
+  ]
+ },
+ "summary": {
+  "scenarios": 16,
+  "scenarios_passed": 16,
+  "checks": 78,
+  "failed_checks": 0,
+  "result": "PASS"
+ }
+}

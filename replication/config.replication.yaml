@@ -1,0 +1,26 @@
+# Replication-only parameters for E2AGI GAI-003 ReverseCross (preregistered replication).
+# The measurement session itself runs the original, unchanged config.yaml; nothing here overrides it.
+study: GAI-003
+session_config: config.yaml          # run unchanged; its digest is checked by gate G1
+results_dir: results/replication     # attempts are written to results/replication/attempt-<k>
+attempts:
+  max_attempts: 3                    # D5: at most three attempts in total
+  refusing_gates: [G3, G4, G5, G6]   # a new attempt follows only an attempt refused by one of these
+code_gate:                           # G1
+  torch_version: "2.14.0+cu130"      # D3: the build the original sessions recorded, run on CPU only
+quiet_gate:                          # G2, the E2AGI GAI-007 rule (D6)
+  browser_processes: [chrome.exe, msedge.exe, firefox.exe]
+  cpu_percent_below: 15.0
+  sample_seconds: 10.0
+  poll_seconds: 20.0
+  cooldown_seconds: 120.0
+  max_wait_seconds: 43200
+completeness:                        # G6
+  calibration_blocks: 5
+  confirmatory_blocks: 8
+  required_files: [windows.csv.gz, predictions.json, session.json]
+analysis:
+  delta: 0.05                        # D1: SESOI as a fraction of store energy (X3) or of mean |dE| (H5)
+  sign_level_r1: 0.99                # R1
+  multiplicity_secondary: 4          # D2: Bonferroni over H4 to H7, sensitivity only
+  original_rho_interval: [0.148, 0.166]   # X2 / R5, bytes per FLOP

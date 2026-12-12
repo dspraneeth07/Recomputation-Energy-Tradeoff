@@ -132,6 +132,8 @@ recomputation-energy-tradeoff/
 │   └── reversecross/           # experiment pipeline; `cli.py` is the entry point
 ├── shared/                     # measurement and accounting modules used by the experiment
 ├── tests/                      # unit, numerical and end-to-end tests
+├── replication/                # preregistered replication: gates, analysis, simulator and tests
+├── prereg/                     # preregistration of the replication (PDF)
 ├── results/                    # every session: raw measurements, run records, analysis outputs and figures
 ├── inputs/                     # energy coefficients of the companion measurement study, used by one exploratory comparison
 ├── assets/                     # logo, photo and the figures shown in this README
@@ -159,6 +161,34 @@ file using SHA-256, with line endings normalised to LF:
 | `PREREGISTRATION.md` + `config.yaml` | <code>fbec394e7b2d62140fa5f6be78b4e6a2edd15db1feb04b26112b1a3c0a7b06aa</code> |
 
 Step 2 above recomputes this digest. Every deviation from the protocol is recorded with the session it affected in `results/`.
+
+## Preregistered replication
+
+A second, independent measurement session will test the primary hypothesis again under a new preregistration. It
+asks whether the calibrated rule still predicts the sign of the energy difference in at least 80% of the decisive
+configurations, and it decides the secondary hypotheses H4 to H7 by their original rules. The session runs the code
+of this repository unchanged, with the same configuration and seeds. At most three attempts are made, a new attempt
+follows only one refused by a validity gate, and the first valid attempt is the confirmatory one.
+
+The full protocol is [`prereg/Atlas-E2AGI-R-GAI-003-ReverseCross-Preregistration-v1.0.pdf`](prereg/Atlas-E2AGI-R-GAI-003-ReverseCross-Preregistration-v1.0.pdf).
+The replication code (gate wrapper, replication analysis, simulator and tests) is in `replication/`.
+
+**OSF registration:** in progress. The registration link and DOI will be listed here once OSF approves it, before any replication session runs.
+
+Every command runs from the repository root:
+
+```bash
+pip install -r replication/requirements-replication.txt
+python -m replication.hashing --verify     # code gate: must report 0 mismatches
+python -m pytest replication/tests         # replication tests
+python -m replication.simulate_session     # dry run on simulated sessions, no measurement
+```
+
+The first command checks the SHA-256 digests of the code the session runs against the values pinned in the
+preregistration. The dry run analyses 16 simulated sessions with planted effects and must report every scenario as
+PASS; it rewrites `replication/dryrun/dry_run_report.json` with identical content. A measured attempt is started only
+by `python -m replication.launch_attempt`, which refuses to launch unless the digests and the PyTorch build match and
+the machine is quiet.
 
 ## Reproducibility
 
