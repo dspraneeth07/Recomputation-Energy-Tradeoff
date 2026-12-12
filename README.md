@@ -173,7 +173,7 @@ follows only one refused by a validity gate, and the first valid attempt is the 
 The full protocol is [`prereg/Atlas-E2AGI-R-GAI-003-ReverseCross-Preregistration-v1.0.pdf`](prereg/Atlas-E2AGI-R-GAI-003-ReverseCross-Preregistration-v1.0.pdf).
 The replication code (gate wrapper, replication analysis, simulator and tests) is in `replication/`.
 
-**OSF registration:** in progress. The registration link and DOI will be listed here once OSF approves it, before any replication session runs.
+**OSF registration:** [osf.io/jtfrv](https://osf.io/jtfrv/), DOI [10.17605/OSF.IO/JTFRV](https://doi.org/10.17605/OSF.IO/JTFRV), registered 2026-12-12 before any replication session. Details and the protocol's SHA-256 are in [`prereg/OSF.md`](prereg/OSF.md).
 
 Every command runs from the repository root:
 
