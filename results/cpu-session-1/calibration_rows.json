@@ -1,0 +1,902 @@
+[
+ {
+  "block": 0,
+  "kernel": "copy_dram_512m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 536870912,
+   "bytes": 536870912,
+   "b_dram": 536870912,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 0.45152323039409153,
+  "s_per_call": 0.011479984515882882,
+  "idle_w": 12.169524233183052,
+  "windows": 2
+ },
+ {
+  "block": 0,
+  "kernel": "copy_l1_32k",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 131072000,
+   "bytes": 131072000,
+   "b_dram": 0.0,
+   "n_kernels": 4000.0
+  },
+  "net_j_per_call": 0.05586476713911023,
+  "s_per_call": 0.0031058072573679953,
+  "idle_w": 12.169524233183052,
+  "windows": 2
+ },
+ {
+  "block": 0,
+  "kernel": "copy_l2_1m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 419430400,
+   "bytes": 419430400,
+   "b_dram": 0.0,
+   "n_kernels": 400.0
+  },
+  "net_j_per_call": 0.06861022883429653,
+  "s_per_call": 0.0017331470372754195,
+  "idle_w": 12.169524233183052,
+  "windows": 2
+ },
+ {
+  "block": 0,
+  "kernel": "copy_llc_16m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 335544320,
+   "bytes": 335544320,
+   "b_dram": 0.0,
+   "n_kernels": 20.0
+  },
+  "net_j_per_call": 0.08848227214953072,
+  "s_per_call": 0.0016155839578559502,
+  "idle_w": 12.169524233183052,
+  "windows": 2
+ },
+ {
+  "block": 0,
+  "kernel": "dispatch",
+  "group": "dispatch",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 5000,
+   "flops": 5000,
+   "b_logical": 60000,
+   "bytes": 60000,
+   "b_dram": 0.0,
+   "n_kernels": 5000.0
+  },
+  "net_j_per_call": 0.08983206871383018,
+  "s_per_call": 0.004238447128333241,
+  "idle_w": 12.169524233183052,
+  "windows": 2
+ },
+ {
+  "block": 0,
+  "kernel": "gelu_dram_512m",
+  "group": "gelu",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 67108864,
+   "flops": 67108864,
+   "b_logical": 536870912,
+   "bytes": 536870912,
+   "b_dram": 536870912,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 0.9126492651720767,
+  "s_per_call": 0.015404868706177525,
+  "idle_w": 12.169524233183052,
+  "windows": 2
+ },
+ {
+  "block": 0,
+  "kernel": "gelu_llc_16m",
+  "group": "gelu",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 20971520,
+   "flops": 20971520,
+   "b_logical": 167772160,
+   "bytes": 167772160,
+   "b_dram": 0.0,
+   "n_kernels": 10.0
+  },
+  "net_j_per_call": 0.1947056723717084,
+  "s_per_call": 0.002588927668496316,
+  "idle_w": 12.169524233183052,
+  "windows": 2
+ },
+ {
+  "block": 0,
+  "kernel": "gemm_1024",
+  "group": "gemm",
+  "features": {
+   "f_mm": 4294967296.0,
+   "f_ew": 0,
+   "flops": 4294967296.0,
+   "b_logical": 25165824,
+   "bytes": 25165824,
+   "b_dram": 0.0,
+   "n_kernels": 2.0
+  },
+  "net_j_per_call": 0.5304836363868954,
+  "s_per_call": 0.007394753913646104,
+  "idle_w": 12.169524233183052,
+  "windows": 2
+ },
+ {
+  "block": 0,
+  "kernel": "gemm_2048",
+  "group": "gemm",
+  "features": {
+   "f_mm": 17179869184.0,
+   "f_ew": 0,
+   "flops": 17179869184.0,
+   "b_logical": 50331648,
+   "bytes": 50331648,
+   "b_dram": 50331648,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 2.1966878238031877,
+  "s_per_call": 0.02982163069294858,
+  "idle_w": 12.169524233183052,
+  "windows": 2
+ },
+ {
+  "block": 0,
+  "kernel": "gemm_512",
+  "group": "gemm",
+  "features": {
+   "f_mm": 4294967296.0,
+   "f_ew": 0,
+   "flops": 4294967296.0,
+   "b_logical": 50331648,
+   "bytes": 50331648,
+   "b_dram": 0.0,
+   "n_kernels": 16.0
+  },
+  "net_j_per_call": 0.5066878387281092,
+  "s_per_call": 0.00760195878342119,
+  "idle_w": 12.169524233183052,
+  "windows": 2
+ },
+ {
+  "block": 1,
+  "kernel": "copy_dram_512m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 536870912,
+   "bytes": 536870912,
+   "b_dram": 536870912,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 0.3958806710141347,
+  "s_per_call": 0.011141250667346333,
+  "idle_w": 15.488189505097331,
+  "windows": 2
+ },
+ {
+  "block": 1,
+  "kernel": "copy_l1_32k",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 131072000,
+   "bytes": 131072000,
+   "b_dram": 0.0,
+   "n_kernels": 4000.0
+  },
+  "net_j_per_call": 0.0483871837434587,
+  "s_per_call": 0.0030973095163161083,
+  "idle_w": 15.488189505097331,
+  "windows": 2
+ },
+ {
+  "block": 1,
+  "kernel": "copy_l2_1m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 419430400,
+   "bytes": 419430400,
+   "b_dram": 0.0,
+   "n_kernels": 400.0
+  },
+  "net_j_per_call": 0.0618422002446158,
+  "s_per_call": 0.00168150895299524,
+  "idle_w": 15.488189505097331,
+  "windows": 2
+ },
+ {
+  "block": 1,
+  "kernel": "copy_llc_16m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 335544320,
+   "bytes": 335544320,
+   "b_dram": 0.0,
+   "n_kernels": 20.0
+  },
+  "net_j_per_call": 0.07490314148281134,
+  "s_per_call": 0.0015847115811298352,
+  "idle_w": 15.488189505097331,
+  "windows": 2
+ },
+ {
+  "block": 1,
+  "kernel": "dispatch",
+  "group": "dispatch",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 5000,
+   "flops": 5000,
+   "b_logical": 60000,
+   "bytes": 60000,
+   "b_dram": 0.0,
+   "n_kernels": 5000.0
+  },
+  "net_j_per_call": 0.07267204234657154,
+  "s_per_call": 0.004234504678701781,
+  "idle_w": 15.488189505097331,
+  "windows": 2
+ },
+ {
+  "block": 1,
+  "kernel": "gelu_dram_512m",
+  "group": "gelu",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 67108864,
+   "flops": 67108864,
+   "b_logical": 536870912,
+   "bytes": 536870912,
+   "b_dram": 536870912,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 0.8454532046092287,
+  "s_per_call": 0.015398331767415258,
+  "idle_w": 15.488189505097331,
+  "windows": 2
+ },
+ {
+  "block": 1,
+  "kernel": "gelu_llc_16m",
+  "group": "gelu",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 20971520,
+   "flops": 20971520,
+   "b_logical": 167772160,
+   "bytes": 167772160,
+   "b_dram": 0.0,
+   "n_kernels": 10.0
+  },
+  "net_j_per_call": 0.1880827996581041,
+  "s_per_call": 0.0025972527104615216,
+  "idle_w": 15.488189505097331,
+  "windows": 2
+ },
+ {
+  "block": 1,
+  "kernel": "gemm_1024",
+  "group": "gemm",
+  "features": {
+   "f_mm": 4294967296.0,
+   "f_ew": 0,
+   "flops": 4294967296.0,
+   "b_logical": 25165824,
+   "bytes": 25165824,
+   "b_dram": 0.0,
+   "n_kernels": 2.0
+  },
+  "net_j_per_call": 0.4810229362323558,
+  "s_per_call": 0.007387656611208658,
+  "idle_w": 15.488189505097331,
+  "windows": 2
+ },
+ {
+  "block": 1,
+  "kernel": "gemm_2048",
+  "group": "gemm",
+  "features": {
+   "f_mm": 17179869184.0,
+   "f_ew": 0,
+   "flops": 17179869184.0,
+   "b_logical": 50331648,
+   "bytes": 50331648,
+   "b_dram": 50331648,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 2.037861716544878,
+  "s_per_call": 0.02978444158397546,
+  "idle_w": 15.488189505097331,
+  "windows": 2
+ },
+ {
+  "block": 1,
+  "kernel": "gemm_512",
+  "group": "gemm",
+  "features": {
+   "f_mm": 4294967296.0,
+   "f_ew": 0,
+   "flops": 4294967296.0,
+   "b_logical": 50331648,
+   "bytes": 50331648,
+   "b_dram": 0.0,
+   "n_kernels": 16.0
+  },
+  "net_j_per_call": 0.4828685287867832,
+  "s_per_call": 0.0075922730901793415,
+  "idle_w": 15.488189505097331,
+  "windows": 2
+ },
+ {
+  "block": 2,
+  "kernel": "copy_dram_512m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 536870912,
+   "bytes": 536870912,
+   "b_dram": 536870912,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 0.3522911478569688,
+  "s_per_call": 0.011096492250923778,
+  "idle_w": 20.94659178953757,
+  "windows": 2
+ },
+ {
+  "block": 2,
+  "kernel": "copy_l1_32k",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 131072000,
+   "bytes": 131072000,
+   "b_dram": 0.0,
+   "n_kernels": 4000.0
+  },
+  "net_j_per_call": 0.033485353247495846,
+  "s_per_call": 0.003123447352028181,
+  "idle_w": 20.94659178953757,
+  "windows": 2
+ },
+ {
+  "block": 2,
+  "kernel": "copy_l2_1m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 419430400,
+   "bytes": 419430400,
+   "b_dram": 0.0,
+   "n_kernels": 400.0
+  },
+  "net_j_per_call": 0.05577767298891548,
+  "s_per_call": 0.0016441076398933411,
+  "idle_w": 20.94659178953757,
+  "windows": 2
+ },
+ {
+  "block": 2,
+  "kernel": "copy_llc_16m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 335544320,
+   "bytes": 335544320,
+   "b_dram": 0.0,
+   "n_kernels": 20.0
+  },
+  "net_j_per_call": 0.06819439578231748,
+  "s_per_call": 0.0015843616936148984,
+  "idle_w": 20.94659178953757,
+  "windows": 2
+ },
+ {
+  "block": 2,
+  "kernel": "dispatch",
+  "group": "dispatch",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 5000,
+   "flops": 5000,
+   "b_logical": 60000,
+   "bytes": 60000,
+   "b_dram": 0.0,
+   "n_kernels": 5000.0
+  },
+  "net_j_per_call": 0.046014711834557825,
+  "s_per_call": 0.004220293057512794,
+  "idle_w": 20.94659178953757,
+  "windows": 2
+ },
+ {
+  "block": 2,
+  "kernel": "gelu_dram_512m",
+  "group": "gelu",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 67108864,
+   "flops": 67108864,
+   "b_logical": 536870912,
+   "bytes": 536870912,
+   "b_dram": 536870912,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 0.7746655045511512,
+  "s_per_call": 0.01542470646258103,
+  "idle_w": 20.94659178953757,
+  "windows": 2
+ },
+ {
+  "block": 2,
+  "kernel": "gelu_llc_16m",
+  "group": "gelu",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 20971520,
+   "flops": 20971520,
+   "b_logical": 167772160,
+   "bytes": 167772160,
+   "b_dram": 0.0,
+   "n_kernels": 10.0
+  },
+  "net_j_per_call": 0.16817393293393884,
+  "s_per_call": 0.0026083914638076397,
+  "idle_w": 20.94659178953757,
+  "windows": 2
+ },
+ {
+  "block": 2,
+  "kernel": "gemm_1024",
+  "group": "gemm",
+  "features": {
+   "f_mm": 4294967296.0,
+   "f_ew": 0,
+   "flops": 4294967296.0,
+   "b_logical": 25165824,
+   "bytes": 25165824,
+   "b_dram": 0.0,
+   "n_kernels": 2.0
+  },
+  "net_j_per_call": 0.47958464465698736,
+  "s_per_call": 0.007427890968402327,
+  "idle_w": 20.94659178953757,
+  "windows": 2
+ },
+ {
+  "block": 2,
+  "kernel": "gemm_2048",
+  "group": "gemm",
+  "features": {
+   "f_mm": 17179869184.0,
+   "f_ew": 0,
+   "flops": 17179869184.0,
+   "b_logical": 50331648,
+   "bytes": 50331648,
+   "b_dram": 50331648,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 1.9205974263080536,
+  "s_per_call": 0.02977618316835655,
+  "idle_w": 20.94659178953757,
+  "windows": 2
+ },
+ {
+  "block": 2,
+  "kernel": "gemm_512",
+  "group": "gemm",
+  "features": {
+   "f_mm": 4294967296.0,
+   "f_ew": 0,
+   "flops": 4294967296.0,
+   "b_logical": 50331648,
+   "bytes": 50331648,
+   "b_dram": 0.0,
+   "n_kernels": 16.0
+  },
+  "net_j_per_call": 0.47124267047831053,
+  "s_per_call": 0.00763959755604935,
+  "idle_w": 20.94659178953757,
+  "windows": 2
+ },
+ {
+  "block": 3,
+  "kernel": "copy_dram_512m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 536870912,
+   "bytes": 536870912,
+   "b_dram": 536870912,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 0.3867188395042921,
+  "s_per_call": 0.011107199815466203,
+  "idle_w": 15.095835163487722,
+  "windows": 2
+ },
+ {
+  "block": 3,
+  "kernel": "copy_l1_32k",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 131072000,
+   "bytes": 131072000,
+   "b_dram": 0.0,
+   "n_kernels": 4000.0
+  },
+  "net_j_per_call": 0.05346820281909746,
+  "s_per_call": 0.0031109001035209143,
+  "idle_w": 15.095835163487722,
+  "windows": 2
+ },
+ {
+  "block": 3,
+  "kernel": "copy_l2_1m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 419430400,
+   "bytes": 419430400,
+   "b_dram": 0.0,
+   "n_kernels": 400.0
+  },
+  "net_j_per_call": 0.06394820189993856,
+  "s_per_call": 0.00159733196399671,
+  "idle_w": 15.095835163487722,
+  "windows": 2
+ },
+ {
+  "block": 3,
+  "kernel": "copy_llc_16m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 335544320,
+   "bytes": 335544320,
+   "b_dram": 0.0,
+   "n_kernels": 20.0
+  },
+  "net_j_per_call": 0.07540937913864038,
+  "s_per_call": 0.001574574514391672,
+  "idle_w": 15.095835163487722,
+  "windows": 2
+ },
+ {
+  "block": 3,
+  "kernel": "dispatch",
+  "group": "dispatch",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 5000,
+   "flops": 5000,
+   "b_logical": 60000,
+   "bytes": 60000,
+   "b_dram": 0.0,
+   "n_kernels": 5000.0
+  },
+  "net_j_per_call": 0.07188531733785619,
+  "s_per_call": 0.004225017755502233,
+  "idle_w": 15.095835163487722,
+  "windows": 2
+ },
+ {
+  "block": 3,
+  "kernel": "gelu_dram_512m",
+  "group": "gelu",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 67108864,
+   "flops": 67108864,
+   "b_logical": 536870912,
+   "bytes": 536870912,
+   "b_dram": 536870912,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 0.9063091445489255,
+  "s_per_call": 0.015421760332274343,
+  "idle_w": 15.095835163487722,
+  "windows": 2
+ },
+ {
+  "block": 3,
+  "kernel": "gelu_llc_16m",
+  "group": "gelu",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 20971520,
+   "flops": 20971520,
+   "b_logical": 167772160,
+   "bytes": 167772160,
+   "b_dram": 0.0,
+   "n_kernels": 10.0
+  },
+  "net_j_per_call": 0.19275469156100683,
+  "s_per_call": 0.002606167333431406,
+  "idle_w": 15.095835163487722,
+  "windows": 2
+ },
+ {
+  "block": 3,
+  "kernel": "gemm_1024",
+  "group": "gemm",
+  "features": {
+   "f_mm": 4294967296.0,
+   "f_ew": 0,
+   "flops": 4294967296.0,
+   "b_logical": 25165824,
+   "bytes": 25165824,
+   "b_dram": 0.0,
+   "n_kernels": 2.0
+  },
+  "net_j_per_call": 0.5145174041795859,
+  "s_per_call": 0.007380849648334773,
+  "idle_w": 15.095835163487722,
+  "windows": 2
+ },
+ {
+  "block": 3,
+  "kernel": "gemm_2048",
+  "group": "gemm",
+  "features": {
+   "f_mm": 17179869184.0,
+   "f_ew": 0,
+   "flops": 17179869184.0,
+   "b_logical": 50331648,
+   "bytes": 50331648,
+   "b_dram": 50331648,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 2.0614512171396493,
+  "s_per_call": 0.029993726237674732,
+  "idle_w": 15.095835163487722,
+  "windows": 2
+ },
+ {
+  "block": 3,
+  "kernel": "gemm_512",
+  "group": "gemm",
+  "features": {
+   "f_mm": 4294967296.0,
+   "f_ew": 0,
+   "flops": 4294967296.0,
+   "b_logical": 50331648,
+   "bytes": 50331648,
+   "b_dram": 0.0,
+   "n_kernels": 16.0
+  },
+  "net_j_per_call": 0.5168389166561465,
+  "s_per_call": 0.007599788017409815,
+  "idle_w": 15.095835163487722,
+  "windows": 2
+ },
+ {
+  "block": 4,
+  "kernel": "copy_dram_512m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 536870912,
+   "bytes": 536870912,
+   "b_dram": 536870912,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 0.3679979794442976,
+  "s_per_call": 0.011085086029411554,
+  "idle_w": 14.467661668148965,
+  "windows": 2
+ },
+ {
+  "block": 4,
+  "kernel": "copy_l1_32k",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 131072000,
+   "bytes": 131072000,
+   "b_dram": 0.0,
+   "n_kernels": 4000.0
+  },
+  "net_j_per_call": 0.05192249749105812,
+  "s_per_call": 0.003117746192705808,
+  "idle_w": 14.467661668148965,
+  "windows": 2
+ },
+ {
+  "block": 4,
+  "kernel": "copy_l2_1m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 419430400,
+   "bytes": 419430400,
+   "b_dram": 0.0,
+   "n_kernels": 400.0
+  },
+  "net_j_per_call": 0.06345458647428934,
+  "s_per_call": 0.0015941441755733237,
+  "idle_w": 14.467661668148965,
+  "windows": 2
+ },
+ {
+  "block": 4,
+  "kernel": "copy_llc_16m",
+  "group": "copy",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 0,
+   "flops": 0,
+   "b_logical": 335544320,
+   "bytes": 335544320,
+   "b_dram": 0.0,
+   "n_kernels": 20.0
+  },
+  "net_j_per_call": 0.07718505073458129,
+  "s_per_call": 0.0015717019089998723,
+  "idle_w": 14.467661668148965,
+  "windows": 2
+ },
+ {
+  "block": 4,
+  "kernel": "dispatch",
+  "group": "dispatch",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 5000,
+   "flops": 5000,
+   "b_logical": 60000,
+   "bytes": 60000,
+   "b_dram": 0.0,
+   "n_kernels": 5000.0
+  },
+  "net_j_per_call": 0.07281767267196243,
+  "s_per_call": 0.0042276697289993425,
+  "idle_w": 14.467661668148965,
+  "windows": 2
+ },
+ {
+  "block": 4,
+  "kernel": "gelu_dram_512m",
+  "group": "gelu",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 67108864,
+   "flops": 67108864,
+   "b_logical": 536870912,
+   "bytes": 536870912,
+   "b_dram": 536870912,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 0.9578205267868523,
+  "s_per_call": 0.0156700919688638,
+  "idle_w": 14.467661668148965,
+  "windows": 2
+ },
+ {
+  "block": 4,
+  "kernel": "gelu_llc_16m",
+  "group": "gelu",
+  "features": {
+   "f_mm": 0,
+   "f_ew": 20971520,
+   "flops": 20971520,
+   "b_logical": 167772160,
+   "bytes": 167772160,
+   "b_dram": 0.0,
+   "n_kernels": 10.0
+  },
+  "net_j_per_call": 0.18998157123848838,
+  "s_per_call": 0.0025654068196623823,
+  "idle_w": 14.467661668148965,
+  "windows": 2
+ },
+ {
+  "block": 4,
+  "kernel": "gemm_1024",
+  "group": "gemm",
+  "features": {
+   "f_mm": 4294967296.0,
+   "f_ew": 0,
+   "flops": 4294967296.0,
+   "b_logical": 25165824,
+   "bytes": 25165824,
+   "b_dram": 0.0,
+   "n_kernels": 2.0
+  },
+  "net_j_per_call": 0.5254048741084465,
+  "s_per_call": 0.007399158476633352,
+  "idle_w": 14.467661668148965,
+  "windows": 2
+ },
+ {
+  "block": 4,
+  "kernel": "gemm_2048",
+  "group": "gemm",
+  "features": {
+   "f_mm": 17179869184.0,
+   "f_ew": 0,
+   "flops": 17179869184.0,
+   "b_logical": 50331648,
+   "bytes": 50331648,
+   "b_dram": 50331648,
+   "n_kernels": 1.0
+  },
+  "net_j_per_call": 2.044377522086001,
+  "s_per_call": 0.029771149504986258,
+  "idle_w": 14.467661668148965,
+  "windows": 2
+ },
+ {
+  "block": 4,
+  "kernel": "gemm_512",
+  "group": "gemm",
+  "features": {
+   "f_mm": 4294967296.0,
+   "f_ew": 0,
+   "flops": 4294967296.0,
+   "b_logical": 50331648,
+   "bytes": 50331648,
+   "b_dram": 0.0,
+   "n_kernels": 16.0
+  },
+  "net_j_per_call": 0.5489788222689658,
+  "s_per_call": 0.007646684349933712,
+  "idle_w": 14.467661668148965,
+  "windows": 2
+ }
+]

@@ -1,0 +1,482 @@
+{
+ "S1-store": {
+  "f_mm": 1611595776.0,
+  "f_ew": 14589982.0,
+  "b_logical": 202989336.0,
+  "b_dram": 0.0,
+  "n_kernels": 106.0,
+  "saved_activation_bytes": 4718592.0,
+  "dropped_activation_bytes": 0.0,
+  "notes": [],
+  "flops": 1626185758.0
+ },
+ "S1-selective": {
+  "f_mm": 1611595776.0,
+  "f_ew": 15114270.0,
+  "b_logical": 207183640.0,
+  "b_dram": 0.0,
+  "n_kernels": 114.0,
+  "saved_activation_bytes": 2621440.0,
+  "dropped_activation_bytes": 2097152.0,
+  "notes": [],
+  "flops": 1626710046.0
+ },
+ "S1-block": {
+  "f_mm": 2148466688.0,
+  "f_ew": 15245342.0,
+  "b_logical": 230776600.0,
+  "b_dram": 0.0,
+  "n_kernels": 138.0,
+  "saved_activation_bytes": 524288.0,
+  "dropped_activation_bytes": 4194304.0,
+  "notes": [],
+  "flops": 2163712030.0
+ },
+ "S1-segment": {
+  "f_mm": 2148466688.0,
+  "f_ew": 15245342.0,
+  "b_logical": 230776600.0,
+  "b_dram": 0.0,
+  "n_kernels": 138.0,
+  "saved_activation_bytes": 196608.0,
+  "dropped_activation_bytes": 4521984.0,
+  "notes": [
+   "segments of 3 blocks"
+  ],
+  "flops": 2163712030.0
+ },
+ "S1-quadratic": {
+  "f_mm": 4027514880.0,
+  "f_ew": 17539102.0,
+  "b_logical": 328032024.0,
+  "b_dram": 0.0,
+  "n_kernels": 250.0,
+  "saved_activation_bytes": 65536.0,
+  "dropped_activation_bytes": 4653056.0,
+  "notes": [],
+  "flops": 4045053982.0
+ },
+ "S2-store": {
+  "f_mm": 25785532416.0,
+  "f_ew": 44119582.0,
+  "b_logical": 725405976.0,
+  "b_dram": 150994944.0,
+  "n_kernels": 106.0,
+  "saved_activation_bytes": 75497472.0,
+  "dropped_activation_bytes": 0.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 25829651998.0
+ },
+ "S2-selective": {
+  "f_mm": 25785532416.0,
+  "f_ew": 52508190.0,
+  "b_logical": 792514840.0,
+  "b_dram": 83886080.0,
+  "n_kernels": 114.0,
+  "saved_activation_bytes": 41943040.0,
+  "dropped_activation_bytes": 33554432.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 25838040606.0
+ },
+ "S2-block": {
+  "f_mm": 34375467008.0,
+  "f_ew": 54605342.0,
+  "b_logical": 918343960.0,
+  "b_dram": 16777216.0,
+  "n_kernels": 138.0,
+  "saved_activation_bytes": 8388608.0,
+  "dropped_activation_bytes": 67108864.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 34430072350.0
+ },
+ "S2-segment": {
+  "f_mm": 34375467008.0,
+  "f_ew": 54605342.0,
+  "b_logical": 918343960.0,
+  "b_dram": 6291456.0,
+  "n_kernels": 138.0,
+  "saved_activation_bytes": 3145728.0,
+  "dropped_activation_bytes": 72351744.0,
+  "notes": [
+   "segments of 3 blocks",
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 34430072350.0
+ },
+ "S2-quadratic": {
+  "f_mm": 64440238080.0,
+  "f_ew": 91305502.0,
+  "b_logical": 1593626904.0,
+  "b_dram": 2097152.0,
+  "n_kernels": 250.0,
+  "saved_activation_bytes": 1048576.0,
+  "dropped_activation_bytes": 74448896.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 64531543582.0
+ },
+ "S3-store": {
+  "f_mm": 12892766208.0,
+  "f_ew": 33086494.0,
+  "b_logical": 476133656.0,
+  "b_dram": 0.0,
+  "n_kernels": 58.0,
+  "saved_activation_bytes": 18874368.0,
+  "dropped_activation_bytes": 0.0,
+  "notes": [],
+  "flops": 12925852702.0
+ },
+ "S3-selective": {
+  "f_mm": 12892766208.0,
+  "f_ew": 35183646.0,
+  "b_logical": 492910872.0,
+  "b_dram": 0.0,
+  "n_kernels": 62.0,
+  "saved_activation_bytes": 10485760.0,
+  "dropped_activation_bytes": 8388608.0,
+  "notes": [],
+  "flops": 12927949854.0
+ },
+ "S3-block": {
+  "f_mm": 17187733504.0,
+  "f_ew": 35707934.0,
+  "b_logical": 553728280.0,
+  "b_dram": 0.0,
+  "n_kernels": 74.0,
+  "saved_activation_bytes": 2097152.0,
+  "dropped_activation_bytes": 16777216.0,
+  "notes": [],
+  "flops": 17223441438.0
+ },
+ "S3-segment": {
+  "f_mm": 17187733504.0,
+  "f_ew": 35707934.0,
+  "b_logical": 553728280.0,
+  "b_dram": 0.0,
+  "n_kernels": 74.0,
+  "saved_activation_bytes": 1048576.0,
+  "dropped_activation_bytes": 17825792.0,
+  "notes": [
+   "segments of 2 blocks"
+  ],
+  "flops": 17223441438.0
+ },
+ "S3-quadratic": {
+  "f_mm": 23630184448.0,
+  "f_ew": 39640094.0,
+  "b_logical": 670120216.0,
+  "b_dram": 0.0,
+  "n_kernels": 98.0,
+  "saved_activation_bytes": 524288.0,
+  "dropped_activation_bytes": 18350080.0,
+  "notes": [],
+  "flops": 23669824542.0
+ },
+ "S4-store": {
+  "f_mm": 51547471872.0,
+  "f_ew": 132269086.0,
+  "b_logical": 1898862872.0,
+  "b_dram": 150994944.0,
+  "n_kernels": 202.0,
+  "saved_activation_bytes": 75497472.0,
+  "dropped_activation_bytes": 0.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 51679740958.0
+ },
+ "S4-selective": {
+  "f_mm": 51547471872.0,
+  "f_ew": 140657694.0,
+  "b_logical": 1965971736.0,
+  "b_dram": 83886080.0,
+  "n_kernels": 218.0,
+  "saved_activation_bytes": 41943040.0,
+  "dropped_activation_bytes": 33554432.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 51688129566.0
+ },
+ "S4-block": {
+  "f_mm": 68727341056.0,
+  "f_ew": 142754846.0,
+  "b_logical": 2209241368.0,
+  "b_dram": 16777216.0,
+  "n_kernels": 266.0,
+  "saved_activation_bytes": 8388608.0,
+  "dropped_activation_bytes": 67108864.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 68870095902.0
+ },
+ "S4-segment": {
+  "f_mm": 68727341056.0,
+  "f_ew": 142754846.0,
+  "b_logical": 2209241368.0,
+  "b_dram": 4194304.0,
+  "n_kernels": 266.0,
+  "saved_activation_bytes": 2097152.0,
+  "dropped_activation_bytes": 73400320.0,
+  "notes": [
+   "segments of 4 blocks",
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 68870095902.0
+ },
+ "S4-quadratic": {
+  "f_mm": 197576359936.0,
+  "f_ew": 221398046.0,
+  "b_logical": 4537080088.0,
+  "b_dram": 1048576.0,
+  "n_kernels": 746.0,
+  "saved_activation_bytes": 524288.0,
+  "dropped_activation_bytes": 74973184.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 197797757982.0
+ },
+ "S5-store": {
+  "f_mm": 25773735936.0,
+  "f_ew": 209347102.0,
+  "b_logical": 2825137944.0,
+  "b_dram": 0.0,
+  "n_kernels": 106.0,
+  "saved_activation_bytes": 18874368.0,
+  "dropped_activation_bytes": 0.0,
+  "notes": [],
+  "flops": 25983083038.0
+ },
+ "S5-selective": {
+  "f_mm": 25773735936.0,
+  "f_ew": 211444254.0,
+  "b_logical": 2841915160.0,
+  "b_dram": 0.0,
+  "n_kernels": 114.0,
+  "saved_activation_bytes": 10485760.0,
+  "dropped_activation_bytes": 8388608.0,
+  "notes": [],
+  "flops": 25985180190.0
+ },
+ "S5-block": {
+  "f_mm": 34363670528.0,
+  "f_ew": 211968542.0,
+  "b_logical": 3137613592.0,
+  "b_dram": 0.0,
+  "n_kernels": 138.0,
+  "saved_activation_bytes": 2097152.0,
+  "dropped_activation_bytes": 16777216.0,
+  "notes": [],
+  "flops": 34575639070.0
+ },
+ "S5-segment": {
+  "f_mm": 34363670528.0,
+  "f_ew": 211968542.0,
+  "b_logical": 3137613592.0,
+  "b_dram": 0.0,
+  "n_kernels": 138.0,
+  "saved_activation_bytes": 786432.0,
+  "dropped_activation_bytes": 18087936.0,
+  "notes": [
+   "segments of 3 blocks"
+  ],
+  "flops": 34575639070.0
+ },
+ "S5-quadratic": {
+  "f_mm": 64428441600.0,
+  "f_ew": 221143582.0,
+  "b_logical": 4231278360.0,
+  "b_dram": 0.0,
+  "n_kernels": 250.0,
+  "saved_activation_bytes": 262144.0,
+  "dropped_activation_bytes": 18612224.0,
+  "notes": [],
+  "flops": 64649585182.0
+ },
+ "S6-store": {
+  "f_mm": 206189887488.0,
+  "f_ew": 264415262.0,
+  "b_logical": 3799724312.0,
+  "b_dram": 301989888.0,
+  "n_kernels": 106.0,
+  "saved_activation_bytes": 150994944.0,
+  "dropped_activation_bytes": 0.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 206454302750.0
+ },
+ "S6-selective": {
+  "f_mm": 206189887488.0,
+  "f_ew": 281192478.0,
+  "b_logical": 3933942040.0,
+  "b_dram": 167772160.0,
+  "n_kernels": 114.0,
+  "saved_activation_bytes": 83886080.0,
+  "dropped_activation_bytes": 67108864.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 206471079966.0
+ },
+ "S6-block": {
+  "f_mm": 274909364224.0,
+  "f_ew": 285386782.0,
+  "b_logical": 4420481304.0,
+  "b_dram": 33554432.0,
+  "n_kernels": 138.0,
+  "saved_activation_bytes": 16777216.0,
+  "dropped_activation_bytes": 134217728.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 275194751006.0
+ },
+ "S6-segment": {
+  "f_mm": 274909364224.0,
+  "f_ew": 285386782.0,
+  "b_logical": 4420481304.0,
+  "b_dram": 12582912.0,
+  "n_kernels": 138.0,
+  "saved_activation_bytes": 6291456.0,
+  "dropped_activation_bytes": 144703488.0,
+  "notes": [
+   "segments of 3 blocks",
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 275194751006.0
+ },
+ "S6-quadratic": {
+  "f_mm": 515427532800.0,
+  "f_ew": 358787102.0,
+  "b_logical": 6593130776.0,
+  "b_dram": 4194304.0,
+  "n_kernels": 250.0,
+  "saved_activation_bytes": 2097152.0,
+  "dropped_activation_bytes": 148897792.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 515786319902.0
+ },
+ "R1-store": {
+  "f_mm": 3225157632.0,
+  "f_ew": 14204446.0,
+  "b_logical": 223586584.0,
+  "b_dram": 0.0,
+  "n_kernels": 202.0,
+  "saved_activation_bytes": 18874368.0,
+  "dropped_activation_bytes": 0.0,
+  "notes": [],
+  "flops": 3239362078.0
+ },
+ "R1-block": {
+  "f_mm": 4298899456.0,
+  "f_ew": 16825886.0,
+  "b_logical": 276015384.0,
+  "b_dram": 0.0,
+  "n_kernels": 266.0,
+  "saved_activation_bytes": 2097152.0,
+  "dropped_activation_bytes": 16777216.0,
+  "notes": [],
+  "flops": 4315725342.0
+ },
+ "R1-reconstruct": {
+  "f_mm": 4298899456.0,
+  "f_ew": 17350174.0,
+  "b_logical": 282306840.0,
+  "b_dram": 0.0,
+  "n_kernels": 282.0,
+  "saved_activation_bytes": 262144.0,
+  "dropped_activation_bytes": 18612224.0,
+  "notes": [],
+  "flops": 4316249630.0
+ },
+ "R2-store": {
+  "f_mm": 25785532416.0,
+  "f_ew": 56720414.0,
+  "b_logical": 893341976.0,
+  "b_dram": 150994944.0,
+  "n_kernels": 202.0,
+  "saved_activation_bytes": 75497472.0,
+  "dropped_activation_bytes": 0.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 25842252830.0
+ },
+ "R2-block": {
+  "f_mm": 34375467008.0,
+  "f_ew": 67206174.0,
+  "b_logical": 1103057176.0,
+  "b_dram": 16777216.0,
+  "n_kernels": 266.0,
+  "saved_activation_bytes": 8388608.0,
+  "dropped_activation_bytes": 67108864.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 34442673182.0
+ },
+ "R2-reconstruct": {
+  "f_mm": 34375467008.0,
+  "f_ew": 69303326.0,
+  "b_logical": 1128223000.0,
+  "b_dram": 2097152.0,
+  "n_kernels": 282.0,
+  "saved_activation_bytes": 1048576.0,
+  "dropped_activation_bytes": 74448896.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 34444770334.0
+ },
+ "R3-store": {
+  "f_mm": 51555336192.0,
+  "f_ew": 132284446.0,
+  "b_logical": 1900640536.0,
+  "b_dram": 150994944.0,
+  "n_kernels": 202.0,
+  "saved_activation_bytes": 75497472.0,
+  "dropped_activation_bytes": 0.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 51687620638.0
+ },
+ "R3-block": {
+  "f_mm": 68735205376.0,
+  "f_ew": 142770206.0,
+  "b_logical": 2211019032.0,
+  "b_dram": 16777216.0,
+  "n_kernels": 266.0,
+  "saved_activation_bytes": 8388608.0,
+  "dropped_activation_bytes": 67108864.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 68877975582.0
+ },
+ "R3-reconstruct": {
+  "f_mm": 68735205376.0,
+  "f_ew": 144867358.0,
+  "b_logical": 2236184856.0,
+  "b_dram": 2097152.0,
+  "n_kernels": 282.0,
+  "saved_activation_bytes": 1048576.0,
+  "dropped_activation_bytes": 74448896.0,
+  "notes": [
+   "saved activations exceed the last-level cache: counted as DRAM write and read"
+  ],
+  "flops": 68880072734.0
+ }
+}

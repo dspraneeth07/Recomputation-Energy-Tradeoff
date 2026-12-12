@@ -1,0 +1,8 @@
+2026-11-18 21:59:41,941 calibration block 0 done
+2026-11-18 22:01:01,717 calibration block 1 done
+2026-11-18 22:02:21,428 calibration block 2 done
+2026-11-18 22:03:41,246 calibration block 3 done
+2026-11-18 22:05:00,992 calibration block 4 done
+2026-11-18 22:05:11,477 predictions frozen: 3e92cfc0e92485b4a052408287255ed1469d0218c2b8f00b8f52778550c8d91b
+2026-11-18 22:12:16,717 confirmatory block 0 done
+2026-11-18 22:19:23,210 confirmatory block 1 done

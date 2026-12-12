@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Activation Recomputation Trades Energy for Memory: A Preregistered Test of the Compute-Memory Energy Balance on a CPU"
+type: software
+authors:
+  - given-names: Dhadi Sai Praneeth
+    family-names: Reddy
+    email: dspraneeth07@gmail.com
+    affiliation: "Department of Computer Science and Engineering, Vasavi College of Engineering (Autonomous), Hyderabad, India"
+    orcid: "https://orcid.org/0009-0002-1272-4666"
+repository-code: "https://github.com/dspraneeth07/recomputation-energy-tradeoff"
+license: Apache-2.0
+keywords:
+  - activation recomputation
+  - gradient checkpointing
+  - reversible neural networks
+  - energy roofline
+  - energy measurement
+  - RAPL
+  - preregistration

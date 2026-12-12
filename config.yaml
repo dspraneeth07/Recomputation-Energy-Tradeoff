@@ -1,0 +1,72 @@
+experiment: GAI-003
+mode: full
+device: cpu
+threads: 4
+pin_to_performance_cores: true
+process_priority: high
+llc_fallback_bytes: 37748736
+model:
+  hidden_ratio: 4
+  classes: 10
+  lr: 0.02
+  momentum: 0.9
+mlp_shapes:
+  - {id: S1, width: 256, batch: 64, depth: 8}
+  - {id: S2, width: 256, batch: 1024, depth: 8}
+  - {id: S3, width: 512, batch: 256, depth: 4}
+  - {id: S4, width: 512, batch: 256, depth: 16}
+  - {id: S5, width: 1024, batch: 64, depth: 8}
+  - {id: S6, width: 1024, batch: 512, depth: 8}
+recompute_policies: [selective, block, segment, quadratic]
+reversible_shapes:
+  - {id: R1, width: 256, batch: 256, depth: 8}
+  - {id: R2, width: 512, batch: 512, depth: 8}
+  - {id: R3, width: 1024, batch: 256, depth: 8}
+blocks: 8
+calibration:
+  blocks: 5
+  bootstrap: 2000
+  scale: 1.0
+measurement:
+  warmup_seconds: 120
+  idle_seconds: 10
+  reference_windows: 3
+  reference_seconds: 3
+  calibration_seconds: 3
+  window_seconds: 5
+  windows_per_cell: 2
+  validation:
+    probe_seconds: 3.0
+    idle_window_seconds: 2.0
+    idle_windows: 5
+    load_seconds: 5.0
+    min_plausible_w: 0.5
+    max_plausible_w: 400.0
+    min_load_response_w: 1.0
+stability:
+  max_reference_cv: 0.10
+  max_median_foreign_cores: 10.0
+hybrid:
+  budgets_bytes: [8388608, 33554432]
+quality:
+  steps: 150
+  check_steps: 5
+  tail: 20
+reconstruction:
+  batch: 128
+  depths: [2, 8, 32]
+  widths: [128, 512]
+  scales: [0.1, 1.0, 10.0]
+  dtypes: [float32, float64]
+  seeds: [0, 1, 2]
+statistics:
+  seed: 20261118
+  bootstrap: 10000
+  sign_interval: 0.95
+  sign_threshold: 0.8
+  min_decisive_fraction: 0.6
+  permutation: 10000
+  h4_alpha: 0.0125
+energy:
+  boundary: CPU package energy (RAPL via the Windows Energy Meter Interface or Linux sysfs), excluding DRAM, storage, display, network and power conversion.
+  requires_measured: true

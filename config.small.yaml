@@ -1,0 +1,89 @@
+# Smoke configuration: tiny shapes, seconds per window, energy optional (proxy allowed).
+experiment: GAI-003
+mode: smoke
+device: cpu
+threads: 2
+pin_to_performance_cores: false
+process_priority: null
+llc_fallback_bytes: 37748736
+model:
+  hidden_ratio: 4
+  classes: 10
+  lr: 0.02
+  momentum: 0.9
+mlp_shapes:
+- id: S1
+  width: 32
+  batch: 16
+  depth: 4
+- id: S2
+  width: 64
+  batch: 64
+  depth: 3
+recompute_policies:
+- selective
+- block
+- segment
+- quadratic
+reversible_shapes:
+- id: R1
+  width: 32
+  batch: 16
+  depth: 3
+blocks: 2
+calibration:
+  blocks: 2
+  bootstrap: 50
+  scale: 0.01
+measurement:
+  warmup_seconds: 0.2
+  idle_seconds: 0.3
+  reference_windows: 2
+  reference_seconds: 0.1
+  calibration_seconds: 0.1
+  window_seconds: 0.1
+  windows_per_cell: 1
+  validation:
+    probe_seconds: 0.3
+    idle_window_seconds: 0.3
+    idle_windows: 2
+    load_seconds: 0.5
+    min_plausible_w: 0.1
+    max_plausible_w: 1000.0
+    min_load_response_w: 0.0
+stability:
+  max_reference_cv: 0.1
+  max_median_foreign_cores: 10.0
+hybrid:
+  budgets_bytes:
+  - 20000
+  - 200000
+quality:
+  steps: 6
+  check_steps: 3
+  tail: 2
+reconstruction:
+  batch: 8
+  depths:
+  - 2
+  widths:
+  - 16
+  scales:
+  - 1.0
+  dtypes:
+  - float32
+  - float64
+  seeds:
+  - 0
+statistics:
+  seed: 20261118
+  bootstrap: 200
+  sign_interval: 0.95
+  sign_threshold: 0.8
+  min_decisive_fraction: 0.6
+  permutation: 200
+  h4_alpha: 0.0125
+energy:
+  boundary: CPU package energy (RAPL via the Windows Energy Meter Interface or Linux
+    sysfs), excluding DRAM, storage, display, network and power conversion.
+  requires_measured: false

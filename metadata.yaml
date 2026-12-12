@@ -1,0 +1,69 @@
+id: GAI-003
+title: "Activation Recomputation Trades Energy for Memory: A Preregistered Test of the Compute-Memory Energy Balance on a CPU"
+authors: Dhadi Sai Praneeth Reddy
+repository: https://github.com/dspraneeth07/recomputation-energy-tradeoff
+preregistration:
+  sha256: fbec394e7b2d62140fa5f6be78b4e6a2edd15db1feb04b26112b1a3c0a7b06aa
+  frozen_at: '2026-11-18'
+  files: [PREREGISTRATION.md, config.yaml]
+# the original experiment record follows
+record:
+  experiment_id: GAI-003
+  id: GAI-003
+  codename: ReverseCross
+  slug: GAI-003
+  construct: Reversibility Crossover Ratio
+  expression: rho* = a / b (bytes/FLOP); recompute cheaper when S / dF > rho*
+  class: Rule
+  priority: P1
+  status: COMPLETE
+  question: Can the sign of E_recompute - E_store be predicted before running, from
+    energy coefficients calibrated on microbenchmarks of the same CPU?
+  claim_type: preregistered_test_of_existing_rule
+  novelty_status: documented_comparison
+  preregistration:
+    sha256: fbec394e7b2d62140fa5f6be78b4e6a2edd15db1feb04b26112b1a3c0a7b06aa
+    frozen_at: '2026-11-18'
+  energy:
+    default_source_tag: measured_windows_emi_rapl_pkg
+    fallback_source_tag: null
+    requires_measured: true
+  release:
+    tag: null
+    doi: null
+  colab: https://github.com/dspraneeth07/recomputation-energy-tradeoff
+  license:
+    code: Apache-2.0
+    documents: CC-BY-4.0
+  program:
+    name: the research programme
+    title: Thermodynamic Accounting of General Intelligence
+    repository: dspraneeth07/the research programme
+  title: 'ReverseCross: predicting the CPU energy crossover between storing, recomputing
+    and reconstructing activations'
+  sessions:
+  - session: pilot-1
+    date: '2026-11-18'
+    status: PILOT
+    use: feasibility only; never pooled
+  - session: attempt-1-aborted
+    date: '2026-11-18'
+    status: ABORTED
+    use: stopped after 2 of 8 blocks for foreign load (reference CV 0.11); never analysed
+  - session: cpu-session-1
+    date: '2026-11-18'
+    status: COMPLETE
+    verdict: supported
+    hypothesis_verdicts:
+      H3: SUPPORTED
+      H4: SUPPORTED
+      H5: AMBIGUOUS
+      H6: SUPPORTED
+      H7: SUPPORTED
+    energy_source: measured_windows_emi_rapl_pkg
+    reference_cv_calibration: 0.0240761224893248
+    reference_cv_confirmatory: 0.0392855375368162
+    commit: 9d3b4cfa5828712f4a31686013cce2357560b31b
+    predictions_sha256: 0aafc4c98269aaff82f952be553f74bdf96af31d388083c0ccd14ec71503c976
+    raw_windows_sha256: c07423351b9a974a4bae9a71bb8e0f742e53ba50a7928e9c0991fcac379ea199
+  primary_session: results/cpu-session-1

@@ -1,0 +1,11 @@
+{
+  "description": "Energy-ledger coefficients of the companion measurement study, used only by the exploratory model comparison in this experiment. Copied unchanged from that study's metrics.json; source_sha256 identifies the source file.",
+  "source_sha256": "35664e6271f1f0bb274348701a43f6d11dbbdf9df61db8a636b16a11e9da0693",
+  "ledger_coeffs": {
+    "F": 1.4354875362659699e-12,
+    "B": 1.0533181376355984e-10,
+    "T": 2.848335984241937,
+    "1": 0.013080526374321
+  },
+  "status": "INVALID_SESSION"
+}
