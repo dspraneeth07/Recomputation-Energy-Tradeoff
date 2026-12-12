@@ -175,6 +175,9 @@ The replication code (gate wrapper, replication analysis, simulator and tests) i
 
 **OSF registration:** [osf.io/jtfrv](https://osf.io/jtfrv/), DOI [10.17605/OSF.IO/JTFRV](https://doi.org/10.17605/OSF.IO/JTFRV), registered 2026-12-12 before any replication session. Details and the protocol's SHA-256 are in [`prereg/OSF.md`](prereg/OSF.md).
 
+**Timeline:** study conducted 18 November 2026 · code published 12 December 2026 · replication preregistered on OSF 12 December 2026
+
+
 Every command runs from the repository root:
 
 ```bash
